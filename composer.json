@@ -36,6 +36,7 @@
 		],
 		"analyze": [
 			"@lint",
+			"@minus-x",
 			"@phpcs"
 		],
 		"fix": [
